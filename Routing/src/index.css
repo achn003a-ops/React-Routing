@@ -1,0 +1,52 @@
+.active{
+    color : black;
+    font-size : 18px;
+    text-decoration: underline;
+}
+
+.main{
+
+    height: 70%;
+    width: 100%;
+    display: flex;
+    gap: 20px;
+    margin: 20px 20px;
+}
+
+.sidebar{
+    display: flex;
+    flex-direction: column;
+    gap:20px;
+    background-color: rgba(0,0,0,0.155);
+    border-radius: 10px;
+    box-shadow: 5px 5px 15px black;
+    max-width: fit-content;
+    padding:20px;
+    margin:20px 5px;
+}
+
+.sidebar-link{
+    color: rgb(112,66,25);
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.sidebar h3{
+    margin:0
+}
+
+.dashboard-child{
+    background-color: rgba(0,0,0,0.155);
+    width:80%;
+    border-radius: 10px;
+    box-shadow: 5px 5px 15px black;
+
+}
+
+
+
+.sidebar{
+    display: flex;
+    gap: 30px;
+    align-items: flex-start;
+}
