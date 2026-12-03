@@ -14,7 +14,7 @@ const [username, setUsername] = useState("")
         e.preventDefault()
 
          if (username === "" || password === "" || email === ""){
-            alert("Please fill all fields")
+            console.log("Please fill all fields")
         }
         else{
             setIsLoggedIn(true)
